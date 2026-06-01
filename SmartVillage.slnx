@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SmartVillage/SmartVillage.vcxproj" Id="9e56a4cf-57b3-406c-8459-944949d83744" />
+</Solution>
